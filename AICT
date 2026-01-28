@@ -1,0 +1,13 @@
+AICT
+user_input = input("Apna first name ya roll number ke last 2 digits likhein: ")
+
+if user_input.lower() == "mohsin" or user_input == "37":
+    print("Code successfully run ho gaya ✅")
+    print("Name: Mohsin Ali")
+    print("Roll No: BSAI023R25P37")
+    print("University: USP Multan")
+    print("Subject: AICT")
+    print("Instructor: Maam Maryem Ismail")
+    print("TikTok ID: @mohsinvibes00")
+else:
+    print("❌ Galat input. Sirf 'Mohsin' ya '37' likhein.")
